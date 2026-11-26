@@ -1,1 +1,0 @@
-# healthcare-landing-page
